@@ -1,0 +1,37 @@
+body {
+    height: 2000px;
+    font-family: Arial, sans-serif;
+}
+
+.head {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url('https://rgo.ru/upload/s34web.imageadapter/275fa6a2cac54a1748b07c7ef1a82544/mariya_shevchenko_kardiogramma_gor_462677_beluha.jpg');;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.info {
+    height: 70vh;
+    background: #ffffff;
+}
+
+
+.offer .container {
+    height: auto;
+    padding-top: 5%;
+    padding-bottom: 5%;
+
+}
+
+.offer h4 {
+    color: #a33333;
+}
+
+.foot {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('https://img.magnific.com/free-photo/close-up-laptop-keyboard-colorful-neon-illumination-backlit-keyboard_169016-29436.jpg?semt=ais_hybrid&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
